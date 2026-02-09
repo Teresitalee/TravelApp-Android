@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Clase Travel App</string>
+
+    <string name="txt_explore">Explore</string>
+    <string name="txt_aspen">Aspen</string>
+    <string name="hint_search">Find things to do</string>
+    <string name="title_popular">Popular</string>
+    <string name="title_recommended">Recommended</string>
+    <string name="rec_aspen_meadows">Explore Aspen Meadows</string>
+    <string name="rec_luxury_hotel">Luxury Hotel &amp; Spa</string>
+
+    <string name="title_facilities">Facilities</string>
+    <string name="facility_wifi">📶 Wi-Fi</string>
+    <string name="facility_pool">🏊 Pool</string>
+    <string name="txt_price_label">Price</string>
+    <string name="btn_book_now">Book Now</string>
+</resources>
